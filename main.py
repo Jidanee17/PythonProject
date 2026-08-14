@@ -1,7 +1,7 @@
 
 
 name = "zidane"
-age = 22
+age = 15
 
 
 print (f"{name} is {age} years old")
